@@ -1,0 +1,32 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+
+# Ignore generated outputs by default...
+results/*.png
+results/*.csv
+results/*.json
+results/sweeps/*.png
+results/sweeps/*.csv
+results/sweeps/*.json
+
+# ...but keep a small curated set so the repository shows results on GitHub.
+!results/results_summary.json
+!results/probability_standard.png
+!results/probability_xy.png
+!results/feasibility_comparison.png
+!results/weight_sectors_standard.png
+!results/weight_sectors_xy.png
+!results/top_bitstrings_side_by_side.png
+
+!results/sweeps/lambda_sweep.csv
+!results/sweeps/lambda_sweep_feasibility.png
+!results/sweeps/depth_comparison.csv
+!results/sweeps/depth_feasibility.png
+!results/sweeps/graph_comparison.csv
+!results/sweeps/graph_comparison_feasibility.png
+!results/sweeps/graph_comparison_best_value.png
+!results/sweeps/optimizer_comparison.csv
+!results/sweeps/optimizer_comparison_energy.png
