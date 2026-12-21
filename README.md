@@ -1,5 +1,7 @@
 # QAOA and XY-QAOA for Maximum 2-Vertex-Cover
 
+**[Project page & video](https://chengadi.science/projects/qaoa-xy-assessment/)** · **[Interactive demo](https://chengadi.science/projects/qaoa-xy-assessment/#lab)** · [Results & scope](https://chengadi.science/projects/qaoa-xy-assessment/#results)
+
 A small Qiskit study comparing standard QAOA with a constraint-preserving
 XY-mixer variant on a constrained combinatorial problem. Everything runs as
 an exact 5-qubit statevector simulation; the QAOA circuits are built by hand
